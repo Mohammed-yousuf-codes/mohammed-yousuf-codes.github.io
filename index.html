@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0d0c" />
+  <meta name="description" content="Mohammed Yousuf — exploring backend engineering, data science and machine learning." />
+  <title>Mohammed Yousuf — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0d0c;--panel:#111513;--panel2:#151b17;--text:#edf2ec;--muted:#9ba69d;--line:#27312a;--lime:#c6f36a;--lime2:#9bc94c;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 75%);z-index:-1}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.mono{font-family:var(--mono);letter-spacing:.02em}.muted{color:var(--muted)}.lime{color:var(--lime)}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(11,13,12,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.07)}
+    .navin{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.06em;font-size:20px}.brand span{color:var(--lime)}.navlinks{display:flex;gap:28px;font:12px var(--mono);color:#b7c0b8}.navlinks a:hover{color:var(--lime)}.navcta{border:1px solid var(--line);padding:10px 15px;border-radius:4px;font:11px var(--mono);color:var(--lime)}
+    .hero{padding:112px 0 96px;position:relative}.hero:after{content:"";position:absolute;width:390px;height:390px;right:3%;top:65px;border:1px solid rgba(198,243,106,.12);border-radius:50%;box-shadow:0 0 0 42px rgba(198,243,106,.018),0 0 0 85px rgba(198,243,106,.012);pointer-events:none}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:var(--lime);font:11px var(--mono);text-transform:uppercase;letter-spacing:.16em}.dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 15px var(--lime)}
+    h1{font-size:clamp(54px,8.6vw,108px);line-height:.98;letter-spacing:-.085em;margin:28px 0 26px;max-width:850px;font-weight:700}h1 em{font-style:normal;color:var(--lime)}.hero p{font-size:17px;max-width:560px;color:#aeb8af;margin:0 0 34px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:14px 19px;border:1px solid var(--line);font:11px var(--mono);border-radius:3px;transition:.2s}.btn.primary{background:var(--lime);border-color:var(--lime);color:#11170c;font-weight:500}.btn:hover{transform:translateY(-3px);border-color:var(--lime)}.herofoot{display:flex;gap:28px;margin-top:72px;padding-top:20px;border-top:1px solid var(--line);font:10px var(--mono);color:#778279;text-transform:uppercase;letter-spacing:.12em}.herofoot span{color:#d6dfd6}
+    section{padding:86px 0;border-top:1px solid rgba(255,255,255,.07)}.sectionhead{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:38px;gap:24px}.kicker{font:11px var(--mono);color:var(--lime);letter-spacing:.15em;text-transform:uppercase}.sectionhead h2{font-size:clamp(32px,5vw,54px);letter-spacing:-.07em;line-height:1.05;margin:10px 0 0}.sectionno{font:11px var(--mono);color:#647067}
+    .aboutgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px}.aboutcopy{font-size:18px;color:#c0c9c1;max-width:660px}.aboutcopy strong{color:var(--text);font-weight:600}.aboutcopy p{margin:0 0 18px}.focusbox{background:var(--panel);border:1px solid var(--line);padding:25px}.focusbox h3{font:11px var(--mono);color:var(--lime);margin:0 0 18px;text-transform:uppercase;letter-spacing:.12em}.focusitem{display:flex;justify-content:space-between;padding:13px 0;border-top:1px solid var(--line);font-size:14px}.focusitem span:last-child{font:10px var(--mono);color:#78847a}
+    .projectgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{background:linear-gradient(145deg,#141a16,#0f1311);border:1px solid var(--line);padding:26px;min-height:270px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:.25s}.project:hover{border-color:#789744;transform:translateY(-4px)}.project:after{content:"";position:absolute;width:160px;height:160px;border:1px solid rgba(198,243,106,.12);border-radius:50%;right:-55px;top:-55px;box-shadow:0 0 0 22px rgba(198,243,106,.025),0 0 0 44px rgba(198,243,106,.018)}.projecttop{display:flex;justify-content:space-between;font:10px var(--mono);color:#829087}.project h3{font-size:23px;letter-spacing:-.05em;margin:27px 0 10px;max-width:360px}.project p{font-size:13px;color:#a2ada4;max-width:430px;margin:0 0 24px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font:9px var(--mono);padding:6px 8px;border:1px solid #303b32;color:#b7c4b8}.project.note{border-style:dashed;background:#101411}.project.note .projecttop{color:var(--lime)}
+    .skillsgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.skillgroup{padding:24px;background:var(--panel);border:1px solid var(--line)}.skillgroup h3{font:11px var(--mono);color:var(--lime);text-transform:uppercase;letter-spacing:.12em;margin:0 0 18px}.skillpills{display:flex;gap:9px;flex-wrap:wrap}.skillpills span{padding:10px 13px;background:#1a211c;border:1px solid #2c382e;font-size:13px}
+    .timeline{border-left:1px solid #526447;margin-left:7px;padding-left:30px}.entry{position:relative;padding:0 0 32px}.entry:before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--lime);left:-35px;top:7px;box-shadow:0 0 14px rgba(198,243,106,.5)}.entry .when{font:10px var(--mono);color:var(--lime);text-transform:uppercase;letter-spacing:.12em}.entry h3{font-size:19px;margin:7px 0 3px;letter-spacing:-.03em}.entry p{color:#9eaaa0;font-size:13px;margin:0;max-width:640px}.achievement{display:grid;grid-template-columns:150px 1fr;gap:28px;align-items:center;background:linear-gradient(110deg,#1a2418,#111612);border:1px solid #35452d;padding:30px}.medal{width:120px;height:120px;border:1px solid rgba(198,243,106,.5);border-radius:50%;display:grid;place-items:center;color:var(--lime);font:12px var(--mono);text-align:center;box-shadow:inset 0 0 35px rgba(198,243,106,.07),0 0 35px rgba(198,243,106,.06)}.achievement h3{font-size:26px;letter-spacing:-.05em;margin:0 0 8px}.achievement p{margin:0;color:#a9b5aa;font-size:14px}
+    .contact{padding:90px 0 45px}.contactpanel{border:1px solid #39472f;background:radial-gradient(circle at 85% 15%,rgba(198,243,106,.1),transparent 30%),#111612;padding:48px}.contactpanel h2{font-size:clamp(40px,7vw,76px);letter-spacing:-.08em;line-height:1;margin:15px 0 18px;max-width:700px}.contactpanel p{color:#aab5aa;max-width:500px;margin-bottom:28px}.socials{display:flex;gap:10px;flex-wrap:wrap}.socials a{border:1px solid #354137;padding:10px 14px;font:10px var(--mono);color:#d5dfd5}.socials a:hover{border-color:var(--lime);color:var(--lime)}
+    footer{display:flex;justify-content:space-between;gap:15px;padding:25px 0 35px;color:#647067;font:10px var(--mono);border-top:1px solid var(--line);margin-top:35px}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,1120px)}.navin{height:66px}.navlinks{display:none}.hero{padding:85px 0 65px}.hero:after{width:220px;height:220px;right:-80px;top:50px}.herofoot{gap:14px;flex-wrap:wrap;margin-top:55px}.aboutgrid,.skillsgrid,.projectgrid{grid-template-columns:1fr}.aboutgrid{gap:25px}.sectionhead{align-items:flex-start}.sectionno{display:none}section{padding:66px 0}.achievement{grid-template-columns:1fr}.medal{width:90px;height:90px}.contactpanel{padding:30px 22px}footer{flex-direction:column}.project{min-height:250px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+
+<style id="reference-inspired-redesign">
+:root{--bg:#080a09;--panel:#101311;--green:#00e765;--muted:#9da59f;--line:rgba(255,255,255,.09)}
+html{scroll-behavior:smooth}
+body{background:var(--bg)!important;color:#f5f7f5!important}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 75% 20%,rgba(0,231,101,.08),transparent 35%);z-index:-1}
+nav,.navbar{background:rgba(8,10,9,.82)!important;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+a{transition:color .25s,background .25s,transform .25s}
+a:hover{color:var(--green)!important}
+.hero,.hero-section{min-height:calc(100vh - 40px);display:grid!important;grid-template-columns:minmax(280px,.78fr) minmax(0,1.42fr);gap:clamp(28px,5vw,76px);align-items:center;padding:32px clamp(20px,5vw,76px)!important}
+.hero:before{content:"";display:block;grid-column:1;grid-row:1;align-self:stretch;min-height:590px;border:1px solid rgba(255,255,255,.12);border-radius:24px;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.88)),url("yousuf-portrait.webp") center 36%/cover no-repeat;box-shadow:0 20px 80px rgba(0,0,0,.5),inset 0 0 0 7px rgba(255,255,255,.025)}
+.hero>*{grid-column:2}
+.hero h1,.hero h2{font-size:clamp(2.8rem,6.2vw,6.1rem)!important;line-height:.99!important;letter-spacing:-.065em!important;max-width:850px}
+.hero h1 em,.hero h1 span,.hero h2 em,.hero h2 span{color:var(--green)!important}
+.hero p{color:#aeb5b0!important;max-width:620px;line-height:1.75}
+.hero .button,.hero button,.btn,.button{border-radius:999px!important}
+section{scroll-margin-top:90px}
+section:not(.hero):not(.hero-section){padding:clamp(64px,9vw,112px) clamp(20px,7vw,100px)!important}
+section h2{letter-spacing:-.045em}
+.card,.project-card,.skill-card,.timeline-item{background:linear-gradient(145deg,#121714,#0d100e)!important;border:1px solid var(--line)!important;border-radius:20px!important}
+.card:hover,.project-card:hover{border-color:rgba(0,231,101,.42)!important;transform:translateY(-5px)}
+button,.btn-primary,.button-primary{background:var(--green)!important;color:#041009!important}
+footer{border-top:1px solid var(--line)}
+@media(max-width:760px){
+ .hero,.hero-section{display:flex!important;flex-direction:column!important;align-items:stretch!important;padding:24px 18px 56px!important;min-height:auto}
+ .hero:before{min-height:420px;width:100%;background-position:center 30%}
+ .hero>*{width:100%}
+ .hero h1,.hero h2{font-size:clamp(2.7rem,13vw,4.5rem)!important}
+}
+</style>
+
+<style>.portfolio-redesign main>section:first-child,.portfolio-redesign main>.container:first-child{min-height:calc(100vh - 40px)}</style>
+<style id="hero-layout-fix">
+.hero-redesign{width:min(1240px,calc(100% - 64px));min-height:calc(100vh - 76px);padding:38px 0 54px;display:grid;grid-template-columns:minmax(280px,.72fr) minmax(0,1.28fr);gap:clamp(32px,6vw,88px);align-items:stretch}
+.hero-redesign:after{width:350px;height:350px;right:2%;top:7%;z-index:0}
+.profile-panel{position:relative;min-height:650px;max-height:780px;overflow:hidden;border:1px solid rgba(255,255,255,.14);border-radius:24px;background:#101411;box-shadow:0 24px 80px rgba(0,0,0,.42);isolation:isolate}
+.profile-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:grayscale(100%) brightness(.72);z-index:-2}
+.profile-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.16) 0%,rgba(0,0,0,.02) 35%,rgba(0,0,0,.92) 100%);z-index:-1}
+.profile-top{position:absolute;top:24px;left:25px;right:25px;display:flex;align-items:center;justify-content:space-between}
+.profile-mark{font-size:22px;font-weight:800;letter-spacing:-.08em}.profile-mark span{color:var(--lime)}
+.profile-status{font:9px var(--mono);letter-spacing:.1em;color:#d5ddd5;background:rgba(0,0,0,.38);padding:9px 11px;border-radius:30px;backdrop-filter:blur(10px)}
+.profile-status i{display:inline-block;width:6px;height:6px;background:var(--lime);border-radius:50%;margin-right:7px;box-shadow:0 0 10px var(--lime)}
+.profile-bottom{position:absolute;left:28px;right:28px;bottom:28px}
+.profile-greeting{font-size:clamp(25px,3vw,34px)!important;color:#fff!important;margin:0 0 8px!important;letter-spacing:-.05em}
+.profile-description{font-size:13px!important;line-height:1.7!important;color:#c1c9c1!important;margin:0 0 22px!important}
+.profile-links{display:flex;gap:10px;flex-wrap:wrap;padding-top:18px;border-top:1px solid rgba(255,255,255,.2)}
+.profile-links a{font:10px var(--mono);letter-spacing:.06em;padding:11px 15px;border:1px solid rgba(255,255,255,.25);border-radius:30px}
+.profile-links a:first-child{background:var(--lime);border-color:var(--lime);color:#10170b!important}
+.hero-main{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;min-width:0;padding:24px 0}
+.hero-meta{display:flex;justify-content:space-between;gap:16px;margin-bottom:70px;font:10px var(--mono);letter-spacing:.12em;color:#78847a}
+.hero-main .eyebrow{margin-bottom:18px}
+.hero-main h1{font-size:clamp(48px,6.1vw,84px);line-height:1.02;letter-spacing:-.075em;margin:0 0 24px;max-width:760px}
+.hero-main>p{font-size:16px;max-width:570px;margin:0 0 28px}
+.hero-main .actions{position:relative;z-index:2}
+.hero-ribbon{height:112px;max-width:670px;margin:32px 0 22px;position:relative;overflow:hidden;display:flex;align-items:center;transform:rotate(-3deg)}
+.hero-ribbon:before{content:"";position:absolute;left:-5%;right:-5%;height:44px;border-radius:50%;border:18px solid transparent;border-top-color:#00df69;border-bottom-color:#008b48;filter:drop-shadow(0 0 16px rgba(0,231,101,.2));transform:skewY(-7deg)}
+.hero-ribbon span{position:relative;margin:auto;font:9px var(--mono);letter-spacing:.2em;color:#d9ffe7;background:#0b0d0c;padding:8px 12px}
+.hero-stats{display:flex;gap:clamp(22px,4vw,55px);padding-top:20px;border-top:1px solid var(--line)}
+.hero-stats div{display:flex;flex-direction:column;gap:5px}
+.hero-stats strong{font-size:29px;line-height:1;letter-spacing:-.06em}
+.hero-stats span{font:9px var(--mono);letter-spacing:.08em;color:#89958b}
+@media(max-width:800px){
+ .hero-redesign{width:calc(100% - 36px);grid-template-columns:1fr;gap:28px;padding:24px 0 54px}
+ .profile-panel{min-height:520px;max-height:620px}
+ .hero-main{padding:20px 0}
+ .hero-meta{margin-bottom:38px}
+ .hero-main h1{font-size:clamp(45px,11vw,72px)}
+ .hero-ribbon{height:80px}
+ .hero-redesign:after{width:220px;height:220px;right:0;top:52%}
+}
+@media(max-width:460px){.profile-panel{min-height:470px}.profile-bottom{left:20px;right:20px;bottom:22px}.hero-stats{gap:16px}.hero-stats strong{font-size:23px}.hero-stats span{font-size:8px}}
+</style>
+
+</head>
+<body class="portfolio-redesign">
+  <nav class="nav"><div class="wrap navin">
+    <a class="brand" href="#home">MY<span>.</span></a>
+    <div class="navlinks"><a href="#about">ABOUT</a><a href="#projects">PROJECTS</a><a href="#skills">SKILLS</a><a href="#journey">JOURNEY</a><a href="#contact">CONTACT</a></div>
+    <a class="navcta" href="#contact">LET'S CONNECT ↗</a>
+  </div></nav>
+
+  <main>
+    <header class="hero wrap hero-redesign" id="home">
+  <aside class="profile-panel">
+    <img class="profile-photo" src="yousuf-portrait.webp" alt="Mohammed Yousuf standing in front of the Petronas Towers">
+    <div class="profile-shade"></div>
+    <div class="profile-top"><span class="profile-mark">MY<span>.</span></span><span class="profile-status"><i></i> OPEN TO OPPORTUNITIES</span></div>
+    <div class="profile-bottom">
+      <p class="profile-greeting">Hey, I'm Yousuf.</p>
+      <p class="profile-description">A curious learner exploring software, data and intelligent systems — with a competitive spirit shaped by sport.</p>
+      <div class="profile-links"><a href="mailto:mohamedyousuf1106@gmail.com">LET'S TALK ↗</a><a href="https://github.com/Mohammed-yousuf-codes" target="_blank" rel="noreferrer">GITHUB ↗</a></div>
+    </div>
+  </aside>
+  <div class="hero-main">
+    <div class="hero-meta"><span>MOHAMMED YOUSUF</span><span>PORTFOLIO · 2026</span></div>
+    <div class="eyebrow"><span class="dot"></span> Curious mind · Competitive spirit</div>
+    <h1>I'm building my<br><em>future</em> in technology<span class="lime">.</span></h1>
+    <p>Exploring the worlds of backend engineering, data science and machine learning — building a strong foundation, one idea and one experiment at a time.</p>
+    <div class="actions"><a class="btn primary" href="#projects">EXPLORE MY WORK ↘</a><a class="btn" href="#about">A LITTLE ABOUT ME</a></div>
+    <div class="hero-ribbon" aria-hidden="true"><span>CURIOUS BY NATURE · BUILT THROUGH CONSISTENCY · ALWAYS LEARNING ·</span></div>
+    <div class="hero-stats"><div><strong>01</strong><span>DRIVEN TO LEARN</span></div><div><strong>GOLD</strong><span>NATIONAL INLINE HOCKEY</span></div><div><strong>03</strong><span>CORE TECH INTERESTS</span></div></div>
+  </div>
+</header>
+
+    <section id="about"><div class="wrap">
+      <div class="sectionhead reveal"><div><div class="kicker">01 / A bit about me</div><h2>Curiosity is my<br>starting point.</h2></div><div class="sectionno">INTRODUCTION — 001</div></div>
+      <div class="aboutgrid reveal">
+        <div class="aboutcopy">
+          <p>I'm <strong>Mohammed Yousuf</strong>, a learner with a growing interest in how software systems work behind the scenes and how data can be turned into useful insight.</p>
+          <p>I'm especially drawn to <strong>backend engineering, data science and machine learning</strong>. I enjoy exploring programming, understanding problems and experimenting with ideas that connect software and intelligent systems.</p>
+          <p>Outside technology, sport has shaped a big part of who I am. Winning a <strong>national gold medal in inline hockey</strong> taught me the value of discipline, consistency and performing as part of a team — qualities I bring to everything I take on.</p>
+        </div>
+        <aside class="focusbox"><h3>Areas I'm exploring</h3>
+          <div class="focusitem"><span>Backend engineering</span><span>01</span></div>
+          <div class="focusitem"><span>Data science</span><span>02</span></div>
+          <div class="focusitem"><span>Machine learning</span><span>03</span></div>
+          <div class="focusitem"><span>Computer vision</span><span>04</span></div>
+        </aside>
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="wrap">
+      <div class="sectionhead reveal"><div><div class="kicker">02 / Selected work</div><h2>Ideas into<br>experiments.</h2></div><div class="sectionno">PROJECTS — 004</div></div>
+      <div class="projectgrid reveal">
+        <article class="project"><div class="projecttop"><span>01 — COMPUTER VISION</span><span>PROJECT</span></div><h3>QC Image Augmentation</h3><p>An image-preparation workflow exploring augmentation techniques for quality-control datasets, with the goal of creating more varied training examples for computer vision tasks.</p><div class="tags"><span class="tag">Python</span><span class="tag">Image Processing</span><span class="tag">Computer Vision</span></div></article>
+        <article class="project"><div class="projecttop"><span>02 — PCB ANALYSIS</span><span>PROJECT</span></div><h3>PCB Block Detection</h3><p>A computer-vision project focused on identifying and locating relevant blocks or regions in printed circuit board imagery as a step toward automated visual inspection.</p><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">Detection</span></div></article>
+        <article class="project"><div class="projecttop"><span>03 — AUTOMATION</span><span>PROJECT</span></div><h3>Automatic Number Plate Detection</h3><p>An exploration of vehicle number-plate detection, combining image processing and text-recognition concepts to investigate an automated number-plate reading workflow.</p><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">OCR Concepts</span></div></article>
+        <article class="project note"><div class="projecttop"><span>04 — DATA & ML</span><span>LEARNING CONCEPT</span></div><h3>Exploratory Data Insights</h3><p>A learning-focused data project concept: explore a dataset, clean and visualize the information, then experiment with a baseline machine-learning model to discover useful patterns.</p><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Data Analysis</span><span class="tag">ML</span></div></article>
+      </div>
+      <p class="muted mono" style="font-size:10px;margin-top:18px">PROJECT DESCRIPTIONS ARE HIGH-LEVEL SUMMARIES; ADD REPOSITORY LINKS AND IMPLEMENTATION DETAILS WHEN READY.</p>
+    </div></section>
+
+    <section id="skills"><div class="wrap">
+      <div class="sectionhead reveal"><div><div class="kicker">03 / Toolkit</div><h2>Tools I work<br>with and learn.</h2></div><div class="sectionno">SKILLS — 005</div></div>
+      <div class="skillsgrid reveal">
+        <div class="skillgroup"><h3>Programming languages</h3><div class="skillpills"><span>C</span><span>C++</span><span>Java</span><span>Python</span></div></div>
+        <div class="skillgroup"><h3>Data</h3><div class="skillpills"><span>SQL</span><span>Data exploration</span><span>Analytical thinking</span></div></div>
+        <div class="skillgroup"><h3>Areas of interest</h3><div class="skillpills"><span>Backend systems</span><span>Machine learning</span><span>Data science</span></div></div>
+        <div class="skillgroup"><h3>Currently building</h3><div class="skillpills"><span>Problem solving</span><span>Project experience</span><span>Technical foundations</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="journey"><div class="wrap">
+      <div class="sectionhead reveal"><div><div class="kicker">04 / The journey</div><h2>Learning never<br>really stops.</h2></div><div class="sectionno">EDUCATION & CERTIFICATIONS</div></div>
+      <div class="timeline reveal">
+        <div class="entry"><div class="when">EDUCATION</div><h3>Nalanda Vidyaniketan</h3><p>Completed both secondary (Class 10) and senior secondary (Class 12) education.</p></div>
+        <div class="entry"><div class="when">CERTIFICATION</div><h3>Advanced Java</h3><p>Edureka — Advanced Java certification.</p></div>
+        <div class="entry"><div class="when">COURSEWORK</div><h3>Meta Full-Stack Developer</h3><p>Coursera — Full-Stack Developer course.</p></div>
+        <div class="entry"><div class="when">COURSEWORK</div><h3>DevOps</h3><p>Coursera — DevOps course.</p></div>
+        <div class="entry"><div class="when">COURSEWORK</div><h3>Fundamentals of Python</h3><p>Python fundamentals coursework.</p></div>
+      </div>
+    </div></section>
+
+    <section id="achievements"><div class="wrap">
+      <div class="sectionhead reveal"><div><div class="kicker">05 / Beyond the screen</div><h2>Driven by<br>discipline.</h2></div><div class="sectionno">SPORTS & ACHIEVEMENTS</div></div>
+      <div class="achievement reveal"><div class="medal">NATIONAL<br>GOLD<br>MEDAL</div><div><h3>National Gold Medalist — Inline Hockey</h3><p>Sport has been a defining part of my journey. Alongside a national gold medal in inline hockey, I've earned other sporting achievements that have strengthened my discipline, resilience, teamwork and competitive mindset.</p></div></div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="wrap">
+      <div class="contactpanel reveal"><div class="kicker">06 / Get in touch</div><h2>Good things start with a conversation<span class="lime">.</span></h2><p>Interested in technology, ideas, collaboration or just exchanging perspectives? I'd be glad to connect.</p>
+        <div class="socials"><a href="mailto:mohamedyousuf1106@gmail.com">EMAIL ↗</a><a href="https://www.linkedin.com/in/mohammed-yousuf-78ba74347" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/Mohammed-yousuf-codes" target="_blank" rel="noreferrer">GITHUB ↗</a></div>
+      </div>
+      <footer><span>© <span id="year"></span> MOHAMMED YOUSUF</span><span>BUILT WITH CURIOSITY & COFFEE</span><a href="#home" class="lime">BACK TO TOP ↑</a></footer>
+    </div></section>
+  </main>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target)}}), {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
